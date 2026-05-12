@@ -1,0 +1,18 @@
+uniRunner 2026/05/12 15:37:15 method=POST url=http://127.0.0.1:40045/v1/echo status=200 duration=1.612865ms request_bytes=3 response_bytes=8 headers=map[Content-Type:[application/octet-stream]]
+uniRunner 2026/05/12 15:37:15 method=GET url=http://127.0.0.1:41255/limit status=200 duration=4.515597ms request_bytes=0 response_bytes=0 headers=map[] error="response exceeded max allowed size"
+uniRunner 2026/05/12 15:37:15 method=GET url=http://127.0.0.1:40647/v1/ping status=200 duration=5.117876ms request_bytes=0 response_bytes=5 headers=map[]
+uniRunner 2026/05/12 15:37:15 method=GET url=http://127.0.0.1:35283/bad status=400 duration=1.960397ms request_bytes=0 response_bytes=11 headers=map[]
+uniRunner 2026/05/12 15:37:15 method=GET url=http://127.0.0.1:38297/a status=200 duration=3.772799ms request_bytes=0 response_bytes=0 headers=map[Authorization:[<redacted>]]
+uniRunner 2026/05/12 15:37:15 method=GET url=http://127.0.0.1:38297/b status=200 duration=628.613µs request_bytes=0 response_bytes=0 headers=map[Authorization:[<redacted>]]
+uniRunner 2026/05/12 15:37:15 method=GET url=http://127.0.0.1:38297/c status=200 duration=190.763µs request_bytes=0 response_bytes=0 headers=map[]
+uniRunner 2026/05/12 15:37:15 method=GET url=https://127.0.0.1:46105/secure status=200 duration=12.973994ms request_bytes=0 response_bytes=6 headers=map[]
+uniRunner 2026/05/12 15:37:15 method=GET url=http://127.0.0.1:32779/slow status=0 duration=50.345328ms request_bytes=0 response_bytes=0 headers=map[] error="Get \"http://127.0.0.1:32779/slow\": context deadline exceeded"
+uniRunner 2026/05/12 15:38:21 method=GET url=http://127.0.0.1:44315/limit status=200 duration=2.836903ms request_bytes=0 response_bytes=0 headers=map[] error="response exceeded max allowed size"
+uniRunner 2026/05/12 15:38:21 method=GET url=http://127.0.0.1:39707/v1/ping status=200 duration=4.834184ms request_bytes=0 response_bytes=5 headers=map[]
+uniRunner 2026/05/12 15:38:21 method=GET url=http://127.0.0.1:35687/bad status=400 duration=10.169257ms request_bytes=0 response_bytes=11 headers=map[]
+uniRunner 2026/05/12 15:38:21 method=GET url=http://127.0.0.1:33947/a status=200 duration=9.510428ms request_bytes=0 response_bytes=0 headers=map[Authorization:[<redacted>]]
+uniRunner 2026/05/12 15:38:21 method=POST url=http://127.0.0.1:40603/v1/echo status=200 duration=12.576494ms request_bytes=3 response_bytes=8 headers=map[Content-Type:[application/octet-stream]]
+uniRunner 2026/05/12 15:38:21 method=GET url=http://127.0.0.1:33947/b status=200 duration=9.45736ms request_bytes=0 response_bytes=0 headers=map[Authorization:[<redacted>]]
+uniRunner 2026/05/12 15:38:21 method=GET url=http://127.0.0.1:33947/c status=200 duration=2.92411ms request_bytes=0 response_bytes=0 headers=map[]
+uniRunner 2026/05/12 15:38:21 method=GET url=http://127.0.0.1:46279/slow status=0 duration=51.088964ms request_bytes=0 response_bytes=0 headers=map[] error="Get \"http://127.0.0.1:46279/slow\": context deadline exceeded"
+uniRunner 2026/05/12 15:38:21 method=GET url=https://127.0.0.1:33693/secure status=200 duration=61.170855ms request_bytes=0 response_bytes=6 headers=map[]
